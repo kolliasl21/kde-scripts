@@ -4,7 +4,7 @@ switch_virtual_keyboard() {
 	declare -a ascii_array
 
 	for ((i=0; i<string_length; i++)); do
-		printf -v temp "%d" "'${target_string:$i:1}"
+		printf -v temp '%d' "'${target_string:$i:1}"
 		ascii_array+=("$temp")
 	done
 
